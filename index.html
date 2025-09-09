@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Habit Tracker</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🎯 Habit Tracker</h1>
+            <p>Build better habits, one day at a time</p>
+        </header>
+
+        <div class="add-habit-section">
+            <form id="habit-form">
+                <div class="input-group">
+                    <input 
+                        type="text" 
+                        id="habit-input" 
+                        placeholder="Enter a new habit..." 
+                        required
+                        maxlength="50"
+                    >
+                    <button type="submit" id="add-habit-btn">Add Habit</button>
+                </div>
+            </form>
+        </div>
+
+        <div class="habits-container">
+            <div class="habits-header">
+                <h2>Your Habits</h2>
+                <div class="stats">
+                    <span id="total-habits">0 habits</span>
+                    <span id="completed-today">0 completed today</span>
+                    <span id="perfect-streak">0 perfect days</span>
+                </div>
+            </div>
+            
+            <div id="habits-list" class="habits-list">
+                <!-- Habits will be dynamically added here -->
+            </div>
+            
+            <div id="empty-state" class="empty-state">
+                <div class="empty-icon">📝</div>
+                <h3>No habits yet</h3>
+                <p>Add your first habit to get started!</p>
+            </div>
+        </div>
+
+        <div class="calendar-section">
+            <h3>This Week</h3>
+            <div id="calendar" class="calendar">
+                <!-- Calendar will be generated here -->
+            </div>
+        </div>
+
+        <div class="chart-section">
+            <h3>Progress Over Time</h3>
+            <div class="chart-container">
+                <canvas id="progress-chart" width="400" height="200"></canvas>
+            </div>
+        </div>
+
+        <div class="developer-section">
+            <h3>Developer Tools</h3>
+            <button id="next-day-btn" class="dev-button">Go to Next Day</button>
+            <button id="reset-data-btn" class="dev-button">Reset All Data</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
